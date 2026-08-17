@@ -19,5 +19,6 @@ just a notebook.
 
 ### 🔬 Right now
 Building and deploying production ML — computer vision + LLM/RAG systems.
+
 **Open to remote AI/ML engineering roles.**
 
