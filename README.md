@@ -1,6 +1,6 @@
 # Hi, I'm Numan 👋
 
-**AI/ML Engineer · PhD (Computer Vision & Deep Learning) · 10+ years full-stack**
+**AI/ML Engineer · PhD Candidate (Computer Vision & Deep Learning) · 10+ years full-stack**
 
 I build machine learning systems end to end, from computer-vision and deep-learning
 models to the production APIs that serve them. Currently completing a PhD in medical
