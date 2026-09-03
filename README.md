@@ -14,7 +14,7 @@ just a notebook.
 ### 🔧 Tech
 **ML / AI:** Python · PyTorch · Deep Learning · Computer Vision · LLMs · RAG · LangChain
 **Serving & backend:** FastAPI · REST APIs · Docker
-**Full-stack (10+ yrs):** Laravel · CodeIgniter · SQL
+**Full-stack (10+ yrs):** Laravel · React · SQL
 
 
 ### 🔬 Right now
